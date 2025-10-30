@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=6,7 python main_sunrgbd.py -b 16

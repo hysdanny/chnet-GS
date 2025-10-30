@@ -1,0 +1,35 @@
+// {
+//     "version": "0.2.0",
+//     "configurations": [
+//         {
+//             "name": "Debug main.py",
+//             "type": "python",
+//             "request": "launch",
+//             "program": "${workspaceFolder}/main.py",
+//             "args": ["-b", "2"],
+//             "env": {
+//                 "CUDA_VISIBLE_DEVICES": "6"
+//             },
+//             "python": "/home/dujw/anaconda3/envs/GS/bin/python",  // 修改为你的 Conda 环境的 Python 路径
+//             "console": "integratedTerminal"
+//         }
+//     ]
+// }
+
+
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug main.py",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "args": ["-b", "1", "--evaluate", "/raid/data_dujw/moyun/CHNet+GS/results/input=rgbd.criterion=l2.lr=0.001.bs=14.wd=1e-06.jitter=0.1.time=2025-04-03@17-50/checkpoint-9.pth.tar"],
+            "env": {
+                "CUDA_VISIBLE_DEVICES": "6"
+            },
+            "console": "integratedTerminal"
+        }
+    ]
+}

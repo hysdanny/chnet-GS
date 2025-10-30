@@ -1,0 +1,13 @@
+rank_metric=rmse
+epoch=20
+rmse=0.178
+mae=0.065
+silog=nan
+squared_rel=0.086
+irmse=216.265
+imae=25.309
+mse=0.040
+absrel=0.041
+lg10=nan
+delta1=0.979
+t_gpu=0.0935
